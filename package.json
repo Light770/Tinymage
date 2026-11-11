@@ -1,0 +1,36 @@
+{
+  "name": "tinyimage",
+  "version": "0.1.0",
+  "description": "Smart perceptual lossy & lossless image compression engine for Node.js (PNG, JPEG, WebP, AVIF) designed to beat TinyPNG",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "tinyimage.node",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "image-compression",
+    "tinypng",
+    "png",
+    "jpeg",
+    "webp",
+    "avif",
+    "oklab",
+    "perceptual",
+    "quantization",
+    "lossy-compression",
+    "zopfli",
+    "image-optimizer"
+  ],
+  "author": "Antigravity Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">= 16.0.0"
+  }
+}
+

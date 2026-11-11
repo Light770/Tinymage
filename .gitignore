@@ -1,0 +1,37 @@
+# Rust / Cargo build artifacts
+/target
+**/*.rs.bk
+*.pdb
+*.exp
+*.lib
+
+# Node.js artifacts
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+package-lock.json
+
+# Native binary build output (can be rebuilt with cargo build --release --lib)
+tinyimage.node
+
+# Benchmark and local test outputs
+benchmark_out/
+test_output_node/
+*.tiny.*
+diff_heatmap.png
+
+# Operating System temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE & Editor configurations
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
