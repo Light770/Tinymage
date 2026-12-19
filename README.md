@@ -1,9 +1,10 @@
-# TinyImage
+# TinyMage
 
 > **Smart Perceptual Image Compression Engine (PNG, JPEG, WebP, AVIF) designed to beat TinyPNG in both compression ratio and visual fidelity.**
 
 [![Language: Rust](https://img.shields.io/badge/language-Rust-orange.svg)](https://www.rust-lang.org/)
 [![Node.js N-API](https://img.shields.io/badge/Node.js-N--API-green.svg)](https://nodejs.org/)
+[![npm package](https://img.shields.io/badge/npm-%40eannestay%2Ftinymage-cb3837.svg)](https://www.npmjs.com/package/@eannestay/tinymage)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 ---
